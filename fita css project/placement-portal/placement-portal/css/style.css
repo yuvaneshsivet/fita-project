@@ -1,0 +1,290 @@
+/* =========================
+   GLOBAL
+========================= */
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease;
+}
+
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero-section {
+  overflow: hidden;
+}
+
+.hero-title {
+  line-height: 1.2;
+}
+
+.hero-img {
+  max-width: 450px;
+  width: 100%;
+}
+
+
+/* =========================
+   LOGIN / REGISTER
+========================= */
+
+.login-body {
+  background:
+    linear-gradient(
+      to right,
+      #0f172a,
+      #1e293b
+    );
+}
+
+.login-left {
+  background:
+    rgba(255, 255, 255, 0.05);
+
+  backdrop-filter: blur(10px);
+}
+
+.login-image {
+  max-width: 450px;
+  width: 100%;
+}
+
+.login-card {
+  width: 100%;
+  max-width: 500px;
+}
+
+.register-card {
+  width: 100%;
+  max-width: 750px;
+}
+
+.glass-card {
+  background:
+    rgba(255, 255, 255, 0.1);
+
+  backdrop-filter: blur(12px);
+
+  transition:
+    background 0.3s ease,
+    transform 0.3s ease;
+}
+
+.glass-card:hover {
+  background:
+    rgba(255, 255, 255, 0.15);
+}
+
+
+/* =========================
+   NAVIGATION
+========================= */
+
+.nav-link {
+  border-radius: 10px;
+
+  padding: 10px;
+
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease;
+}
+
+.nav-link:hover {
+  background-color:
+    rgba(255, 255, 255, 0.1);
+}
+
+
+/* =========================
+   RECRUITERS
+========================= */
+
+.recruiters-section {
+  background-color: #f8fafc;
+}
+
+.recruiter-card {
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.recruiter-card:hover {
+  transform: translateY(-10px);
+
+  box-shadow:
+    0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.company-logo {
+  width: 70px;
+  height: 70px;
+  object-fit: contain;
+}
+
+
+/* =========================
+   FEATURES
+========================= */
+
+.feature-box {
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.feature-box:hover {
+  transform: translateY(-8px);
+
+  box-shadow:
+    0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.feature-icon {
+  width: 80px;
+  height: 80px;
+
+  margin: auto;
+
+  border-radius: 50%;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background-color:
+    rgba(13, 110, 253, 0.1);
+}
+
+
+/* =========================
+   JOBS
+========================= */
+
+.job-item {
+  transition: 0.3s ease;
+}
+
+.job-card {
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.job-card:hover {
+  transform: translateY(-8px);
+
+  box-shadow:
+    0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+
+/* =========================
+   DASHBOARD
+========================= */
+
+.offcanvas {
+  width: 250px !important;
+}
+
+
+/* =========================
+   DARK MODE
+========================= */
+
+.dark-mode {
+  background-color:
+    #0f172a !important;
+
+  color: white !important;
+}
+
+.dark-mode .card,
+.dark-mode .bg-white,
+.dark-mode .bg-light,
+.dark-mode .offcanvas {
+  background-color:
+    #1e293b !important;
+
+  color: white !important;
+}
+
+.dark-mode .table {
+  color: white !important;
+}
+
+.dark-mode .text-muted {
+  color: #cbd5e1 !important;
+}
+
+.dark-mode .form-control,
+.dark-mode .form-select {
+  background-color:
+    #334155;
+
+  border-color:
+    #475569;
+
+  color: white;
+}
+
+.dark-mode .form-control::placeholder {
+  color: #cbd5e1;
+}
+
+.dark-mode .input-group-text {
+  background-color:
+    #334155;
+
+  border-color:
+    #475569;
+
+  color: white;
+}
+
+.dark-mode footer {
+  background-color:
+    #020617 !important;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 992px) {
+
+  .hero-section {
+    text-align: center;
+  }
+
+  .hero-img {
+    max-width: 320px;
+  }
+
+  .login-image {
+    max-width: 300px;
+  }
+
+}
+
+@media (max-width: 576px) {
+
+  .hero-title {
+    font-size: 2.5rem;
+  }
+
+  .login-card,
+  .register-card {
+    border-radius: 20px;
+  }
+
+}

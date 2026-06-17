@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8" />
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  />
+
+  <title>Placement Portal | Profile</title>
+
+  <meta
+    name="description"
+    content="Manage your placement profile and career information."
+  />
+
+  <!-- FAVICON -->
+
+  <link
+    rel="icon"
+    type="image/png"
+    href="assets/icons/favicon.png"
+  />
+
+  <!-- Bootstrap CSS -->
+
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  />
+
+  <!-- Bootstrap Icons -->
+
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+  />
+
+  <!-- Custom CSS -->
+
+  <link
+    rel="stylesheet"
+    href="css/style.css"
+  />
+
+</head>
+
+<body class="bg-light">
+
+  <!-- NAVBAR -->
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark py-3 shadow">
+
+    <div class="container">
+
+      <!-- LOGO -->
+
+      <a
+        class="navbar-brand fw-bold fs-3"
+        href="home.html"
+      >
+        Placement Portal
+      </a>
+
+      <!-- TOGGLER -->
+
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#navbarNav"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- NAVIGATION -->
+
+      <div
+        class="collapse navbar-collapse"
+        id="navbarNav"
+      >
+
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+
+          <li class="nav-item">
+            <a
+              class="nav-link"
+              href="dashboard.html"
+            >
+              Dashboard
+            </a>
+          </li>
+
+          <li class="nav-item">
+            <a
+              class="nav-link"
+              href="jobs.html"
+            >
+              Jobs
+            </a>
+          </li>
+
+          <li class="nav-item">
+            <a
+              class="nav-link active"
+              href="profile.html"
+            >
+              Profile
+            </a>
+          </li>
+
+          <!-- THEME TOGGLE -->
+
+          <li class="nav-item mt-3 mt-lg-0">
+
+            <button
+              class="btn btn-outline-light"
+              id="themeToggle"
+            >
+              <i class="bi bi-moon-fill"></i>
+            </button>
+
+          </li>
+
+          <!-- LOGOUT -->
+
+          <li class="nav-item ms-lg-2 mt-3 mt-lg-0">
+
+            <a
+              href="#"
+              class="btn btn-danger"
+              id="logoutBtn"
+            >
+              <i class="bi bi-box-arrow-right me-2"></i>
+              Logout
+            </a>
+
+          </li>
+
+        </ul>
+
+      </div>
+
+    </div>
+
+  </nav>
+
+  <!-- PROFILE SECTION -->
+
+  <section class="py-5">
+
+    <div class="container">
+
+      <div class="row g-4">
+
+        <!-- LEFT SIDE -->
+
+        <div class="col-lg-4">
+
+          <!-- PROFILE CARD -->
+
+          <div class="card border-0 shadow-sm rounded-4 text-center">
+
+            <div class="card-body p-5">
+
+              <!-- PROFILE IMAGE -->
+
+              <img
+                src="assets/images/profile.png"
+                class="rounded-circle img-fluid mb-4 shadow"
+                width="150"
+                alt="Profile"
+              />
+
+              <!-- NAME -->
+
+              <h3 class="fw-bold mb-2">
+                John Doe
+              </h3>
+
+              <!-- ROLE -->
+
+              <p class="text-muted mb-4">
+                Frontend Developer
+              </p>
+
+              <!-- SOCIAL LINKS -->
+
+              <div
+                class="d-flex justify-content-center gap-3 mb-5"
+              >
+
+                <a
+                  href="#"
+                  class="btn btn-light rounded-circle"
+                >
+                  <i class="bi bi-github"></i>
+                </a>
+
+                <a
+                  href="#"
+                  class="btn btn-primary rounded-circle"
+                >
+                  <i class="bi bi-linkedin"></i>
+                </a>
+
+                <a
+                  href="#"
+                  class="btn btn-danger rounded-circle"
+                >
+                  <i class="bi bi-envelope-fill"></i>
+                </a>
+
+              </div>
+
+              <!-- PROFILE COMPLETION -->
+
+              <div class="text-start">
+
+                <div
+                  class="d-flex justify-content-between mb-2"
+                >
+
+                  <span class="fw-semibold">
+                    Profile Completion
+                  </span>
+
+                  <span class="fw-bold">
+                    Live
+                  </span>
+
+                </div>
+
+                <div class="progress">
+
+                  <div
+                    class="progress-bar progress-bar-striped progress-bar-animated"
+                    id="profileProgress"
+                    style="width: 80%"
+                  >
+                    80%
+                  </div>
+
+                </div>
+
+              </div>
+
+            </div>
+
+          </div>
+
+          <!-- SKILLS -->
+
+          <div class="card border-0 shadow-sm rounded-4 mt-4">
+
+            <div class="card-body p-4">
+
+              <h5 class="fw-bold mb-4">
+                Skills
+              </h5>
+
+              <div class="d-flex flex-wrap gap-2">
+
+                <span class="badge bg-primary p-2">
+                  HTML
+                </span>
+
+                <span class="badge bg-primary p-2">
+                  CSS
+                </span>
+
+                <span class="badge bg-primary p-2">
+                  Bootstrap
+                </span>
+
+                <span class="badge bg-primary p-2">
+                  JavaScript
+                </span>
+
+                <span class="badge bg-primary p-2">
+                  Java
+                </span>
+
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+        <!-- RIGHT SIDE -->
+
+        <div class="col-lg-8">
+
+          <!-- ABOUT -->
+
+          <div class="card border-0 shadow-sm rounded-4 mb-4">
+
+            <div class="card-body p-4">
+
+              <h4 class="fw-bold mb-3">
+                About Me
+              </h4>
+
+              <p class="text-muted mb-0">
+
+                Passionate frontend developer interested in creating
+                responsive and user-friendly web applications.
+                Looking for opportunities to grow and contribute
+                to innovative projects.
+
+              </p>
+
+            </div>
+
+          </div>
+
+          <!-- EDUCATION -->
+
+          <div class="card border-0 shadow-sm rounded-4 mb-4">
+
+            <div class="card-body p-4">
+
+              <h4 class="fw-bold mb-4">
+                Education
+              </h4>
+
+              <div class="border-start border-3 ps-4">
+
+                <div class="mb-4">
+
+                  <h5 class="fw-bold mb-1">
+                    B.Tech - Computer Science
+                  </h5>
+
+                  <p class="text-muted mb-1">
+                    XYZ College of Engineering
+                  </p>
+
+                  <small class="text-secondary">
+                    2022 - 2026
+                  </small>
+
+                </div>
+
+                <div>
+
+                  <h5 class="fw-bold mb-1">
+                    Intermediate
+                  </h5>
+
+                  <p class="text-muted mb-1">
+                    ABC Junior College
+                  </p>
+
+                  <small class="text-secondary">
+                    2020 - 2022
+                  </small>
+
+                </div>
+
+              </div>
+
+            </div>
+
+          </div>
+
+          <!-- EDIT PROFILE -->
+
+          <div class="card border-0 shadow-sm rounded-4">
+
+            <div class="card-body p-4">
+
+              <div
+                class="d-flex justify-content-between align-items-center mb-4"
+              >
+
+                <h4 class="fw-bold mb-0">
+                  Edit Profile
+                </h4>
+
+                <span class="badge bg-primary">
+                  Editable
+                </span>
+
+              </div>
+
+              <!-- FORM -->
+
+              <form id="profileForm">
+
+                <div class="row g-4">
+
+                  <!-- NAME -->
+
+                  <div class="col-md-6">
+
+                    <label class="form-label">
+                      Full Name
+                    </label>
+
+                    <input
+                      type="text"
+                      class="form-control profile-input"
+                      id="profileName"
+                      value="John Doe"
+                    />
+
+                  </div>
+
+                  <!-- EMAIL -->
+
+                  <div class="col-md-6">
+
+                    <label class="form-label">
+                      Email
+                    </label>
+
+                    <input
+                      type="email"
+                      class="form-control profile-input"
+                      id="profileEmail"
+                      value="john@example.com"
+                    />
+
+                  </div>
+
+                  <!-- PHONE -->
+
+                  <div class="col-md-6">
+
+                    <label class="form-label">
+                      Phone
+                    </label>
+
+                    <input
+                      type="tel"
+                      class="form-control profile-input"
+                      id="profilePhone"
+                      value="+91 9876543210"
+                    />
+
+                  </div>
+
+                  <!-- LOCATION -->
+
+                  <div class="col-md-6">
+
+                    <label class="form-label">
+                      Location
+                    </label>
+
+                    <input
+                      type="text"
+                      class="form-control profile-input"
+                      id="profileLocation"
+                      value="Hyderabad"
+                    />
+
+                  </div>
+
+                  <!-- RESUME -->
+
+                  <div class="col-12">
+
+                    <label class="form-label">
+                      Upload Resume
+                    </label>
+
+                    <input
+                      type="file"
+                      class="form-control"
+                    />
+
+                  </div>
+
+                  <!-- ABOUT -->
+
+                  <div class="col-12">
+
+                    <label class="form-label">
+                      About
+                    </label>
+
+                    <textarea
+                      rows="4"
+                      class="form-control profile-input"
+                      id="profileAbout"
+                    >Passionate frontend developer.</textarea>
+
+                  </div>
+
+                  <!-- BUTTON -->
+
+                  <div class="col-12 d-grid">
+
+                    <button
+                      type="submit"
+                      class="btn btn-primary btn-lg"
+                    >
+                      Save Changes
+                    </button>
+
+                  </div>
+
+                </div>
+
+              </form>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- TOAST CONTAINER -->
+
+  <div
+    id="toastContainer"
+    class="position-fixed top-0 end-0 p-3"
+    style="z-index: 9999;"
+  ></div>
+
+  <!-- Bootstrap JS -->
+
+  <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+  </script>
+
+  <!-- SCRIPT -->
+
+  <script src="js/script.js"></script>
+
+</body>
+
+</html>
